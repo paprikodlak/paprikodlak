@@ -28,7 +28,7 @@ I'm a tinkerer at heart — I like turning ideas into physical things with micro
 ### 🗺️ Interests at a glance
 
 ```
-Embedded systems  ████████████░░░  Arduino · ESP32 · C++
+Embedded systems   ████████████░░░  Arduino · ESP32 · C++
 Physical computing ██████████░░░░░  Raspberry Pi · e-ink · sensors
 Python scripting   ████████░░░░░░░  APIs · automation · data
 Puzzle solving     ██████░░░░░░░░░  Algorithms · Advent of Code
@@ -37,5 +37,5 @@ Puzzle solving     ██████░░░░░░░░░  Algorithms · 
 ---
 
 <div align="center">
-  <sub>Built with ☕ and a healthy disregard for blinking LEDs at 3 am.</sub>
+  <sub>Built with ☕ and a healthy disregard for blinking LEDs at 3 AM.</sub>
 </div>
